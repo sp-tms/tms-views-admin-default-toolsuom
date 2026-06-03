@@ -1,12 +1,12 @@
 {
-	"name" : "SystemToolsUom",
+	"name" : "ToolsUom",
 	"display_name" : "Units of measurements View",
 	"description" : "<p>TMS Units of measurements View</p>",
 	"module_type" : "views",
 	"app_type" : "tms",
 	"category" : "admin",
 	"version" : "0.0.0",
-	"repo" : "https://github.com/sp-tms/tms-views-admin-default-systemtoolsuom",
+	"repo" : "https://github.com/sp-tms/tms-views-admin-default-toolsuom",
 	"dependencies" : 
 	{
 		"core" : 
